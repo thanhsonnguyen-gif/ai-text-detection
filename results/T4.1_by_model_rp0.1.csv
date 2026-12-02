@@ -1,0 +1,13 @@
+model,count
+human,9650
+mistral-chat,5944
+gpt2,5908
+llama-chat,5830
+mistral,5807
+mpt,5773
+mpt-chat,5709
+cohere,2978
+cohere-chat,2928
+chatgpt,2926
+gpt4,2828
+gpt3,2706

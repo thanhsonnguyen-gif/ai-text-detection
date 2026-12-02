@@ -1,0 +1,4 @@
+mô hình,auroc,auroc,tpr,tpr,fpr,fpr,fpr_at_0.5,fpr_at_0.5,tpr_at_fpr_oracle,tpr_at_fpr_oracle
+,mean,std,mean,std,mean,std,mean,std,mean,std
+baseline,0.9011,0.002,0.7039,0.0068,0.0632,0.0066,0.604,0.002,0.6757,0.009
+defended,0.9011,0.0019,0.7054,0.0063,0.065,0.0065,0.6033,0.0019,0.676,0.009
