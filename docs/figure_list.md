@@ -21,4 +21,6 @@
 | F5.5_attack_strength | TPR theo cường độ tấn công tự cài | E2 | 5.2 | 05/11 | ☐ |
 | T5.5_unseen_generators | AUROC, TPR trên LLM đã thấy và chưa thấy | E3 | 5.3 | 05/11 | ☐ |
 | T5.6_model_compare | LR, NB (, RoBERTa): độ chính xác, thời gian, phần cứng | E4 | 5.4 | 06/11 | ☐ |
+| T5.6d_roberta_norm_clean | RoBERTa gốc / huấn luyện lại / + chuẩn hóa trên văn bản sạch | E4c | 5.6 | 04/12 | ☐ |
+| T5.6e_roberta_norm_attacks / F5.6_roberta_norm_attacks | RoBERTa ± chuẩn hóa và LR + chuẩn hóa trên 11 tấn công | E4c | 5.6 | 04/12 | ☐ |
 | Ảnh chụp demo | Gradio trước / sau tấn công | 00 | 5.5 | 06/11 | ☐ |

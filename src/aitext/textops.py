@@ -4,6 +4,7 @@ Bản Spark (hàm native, chạy phân tán) dùng cho thí nghiệm; bản Pyth
 Mọi người dùng chung file này để định nghĩa "tấn công" và "chuẩn hóa" luôn thống nhất.
 """
 import hashlib
+import re
 from pyspark.sql import functions as F
 
 from . import config
@@ -58,6 +59,17 @@ _L2C = str.maketrans(LATIN, CYRIL)
 
 def _py_pick(w, rate):
     return int(hashlib.md5(w.encode("utf-8")).hexdigest(), 16) % rate == 0
+
+
+_PY_NORM = {v: str.maketrans(src, dst) for v, (src, dst) in NORM_MAP.items()}
+_ZW_RE, _WS_RE = re.compile(ZW_CLASS), re.compile(r"\s+")
+
+
+def py_normalize(text, version=2, lower=True):
+    """Bản Python của normalize() (cùng bảng ký tự, cùng thứ tự bước) cho mô hình không chạy trên Spark (RoBERTa, E4c).
+    lower=False: giữ chữ hoa/thường, vì tokenizer của RoBERTa phân biệt hoa thường; chữ thường chỉ là lựa chọn của TF-IDF."""
+    t = _WS_RE.sub(" ", _ZW_RE.sub("", text).translate(_PY_NORM[version])).strip()
+    return t.lower() if lower else t
 
 
 def py_attack(text, kind="both", rate=None):
