@@ -1,5 +1,6 @@
 # results/
 
-- Kết quả đầy đủ (CSV, hình) được notebook ghi vào **Google Drive**: `AI-Text-Project/results/`.
-- Thư mục này trên GitHub chỉ chứa **bảng và hình chốt cuối** dùng cho báo cáo. Chép từ Drive về sau mốc đóng băng 06/11.
-- `runs.csv` trên Drive là nhật ký mọi lần chạy (ai chạy, cấu hình gì, kết quả gì). Không sửa tay.
+- Bảng (`T*.csv`, kèm ghi chú `*_notes.md`) và hình (`figures/F*.png`) chính thức dùng trong báo cáo cuối kỳ; mã từng bảng, hình theo `docs/figure_list.md` và Phụ lục A của báo cáo.
+- Tệp có hậu tố `_rp0.1` hoặc `_v1` là kết quả của các lần chạy đã bị thay thế, giữ lại để đối chiếu.
+- `runs.csv` là nhật ký mọi lần đo trên tập test (thời gian UTC, cấu hình, chỉ số), do `evaluate.log_run` ghi. Không sửa tay.
+- Bản gốc do notebook ghi nằm trên Google Drive `AI-Text-Project/results/`.
