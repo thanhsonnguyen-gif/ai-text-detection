@@ -72,3 +72,5 @@ time,experiment,owner,setting,auroc,tpr,fpr,threshold,fpr_at_0.5,tpr_at_fpr_orac
 2026-11-05T07:12:41,E2b,Son&Tai,defended_v1|alternative_spelling,0.9103,0.7208,0.0613,0.7309,,,3311,
 2026-11-05T07:12:49,E2b,Son&Tai,defended_v2|alternative_spelling,0.9102,0.7208,0.0632,0.7309,,,3311,
 2026-11-28T20:20:24,E4b,Son&Tai,roberta|clean|19.6k,0.9967,0.9885,0.0512,-0.2828,0.0481,0.9884,15840,"train 273s + test 64s, Tesla T4, roberta-base 1 epoch maxlen 256, điểm log-odds"
+2026-12-02T09:16:02,E4c,Son&Tai,roberta|norm|19.6k,0.9863,0.9302,0.0346,5.627,0.2262,0.9409,15840,"train 264s + test 63s, Tesla T4, chuẩn hóa v2 lower=False"
+2026-12-02T09:17:06,E4c,Son&Tai,roberta|raw|19.6k,0.9967,0.9881,0.0485,0.0868,0.0485,0.9884,15840,"train 270s + test 63s, Tesla T4, huấn luyện lại không chuẩn hóa"
