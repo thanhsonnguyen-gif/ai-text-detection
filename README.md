@@ -32,6 +32,8 @@ Bảng và hình đầy đủ trong [`results/`](results/); nhật ký mọi l�
 | Dữ liệu đã xử lý (Parquet) | Google Drive `AI-Text-Project/data/parquet/` | train 58.987 · val 6.851 · test 15.840 · tấn công ~37.000 |
 | Mô hình LR và ngưỡng | Google Drive `AI-Text-Project/models/` (`lr_base`, `lr_def`, `lr_def_v2`, `thresholds.json`) | |
 
+**Dữ liệu đã xử lý, mô hình và kết quả:** [thư mục Google Drive `AI-Text-Project`](https://drive.google.com/drive/folders/1l4a_XusiLnBe3Ib0H22e1E8djbDSkhiN?usp=sharing) (quyền xem).
+
 Dữ liệu gốc quá lớn để đưa lên GitHub. Notebook `01_data_prep` tải RAID, gán nhãn, chia tập theo `source_id` (băm, cố định nên chạy lại cho kết quả giống hệt) và ghi Parquet lên Drive.
 
 ## Cấu trúc kho
@@ -45,7 +47,9 @@ docs/           figure_list.md (mã bảng/hình của từng thí nghiệm) · 
 
 ## Chạy lại
 
-1. Trên Google Drive tạo thư mục `AI-Text-Project` trong My Drive.
+1. Chuẩn bị thư mục `AI-Text-Project` trong My Drive, theo một trong hai cách:
+   - **Dùng dữ liệu và mô hình có sẵn** (đủ để chạy demo và đọc kết quả): mở [link Drive](https://drive.google.com/drive/folders/1l4a_XusiLnBe3Ib0H22e1E8djbDSkhiN?usp=sharing), chọn **Organize → Add shortcut → My Drive**, giữ tên `AI-Text-Project`. Link chỉ có quyền xem nên các notebook ghi kết quả (E1–E5) sẽ báo lỗi quyền ghi.
+   - **Chạy lại từ đầu:** tạo thư mục trống `AI-Text-Project` trong My Drive rồi chạy `01_data_prep` trước.
 2. Trong Colab: **File → Open notebook → GitHub**, nhập `thanhsonnguyen-gif/ai-text-detection`, mở notebook cần chạy rồi **Runtime → Run all**. Ô BOOTSTRAP đầu notebook tự gắn Drive, tải mã, cài thư viện và khởi tạo Spark.
 3. Chạy theo thứ tự:
 
